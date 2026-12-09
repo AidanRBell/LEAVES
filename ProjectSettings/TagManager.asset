@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Stage
+  - Bounce Box
+  - Dish
+  - Dish Washer
+  - Bouncer
+  - Button
+  - Light Clothes
+  - Dark Clothes
+  - Light Laundry Bin
+  - Dark Laundry Bin
+  - Invisible Wall
+  - Obstacle
+  - Paddle
+  - Trash Bag
+  - Trash Bin
+  - Cat Food Can
+  - Peanea Peice
+  - Crawly
+  - Lightbulb
+  - Obstacle Hitbox
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Stage
+  - Invisible Wall
+  - Enemy
+  - Bouncer
+  - Fly
+  - Dish
+  - Button
+  - Screen
+  - Clothes
+  - Laundry Bin
+  - Duey
+  - Obstactle
+  - Trash Bag
+  - Trash Bin
+  - Cat Food Can
+  - Shell
+  - Nut
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Item
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

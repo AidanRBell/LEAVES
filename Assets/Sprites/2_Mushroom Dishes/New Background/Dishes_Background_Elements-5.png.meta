@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: b36b28b3b8ae67b45b061362d5bb2d69
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4619572653330137725
+    second: Dishes_Background_Elements-5_0
+  - first:
+      213: -5512442214935340274
+    second: Dishes_Background_Elements-5_1
+  - first:
+      213: 5717647898233703396
+    second: Dishes_Background_Elements-5_2
+  - first:
+      213: -5613574530096229640
+    second: Dishes_Background_Elements-5_3
+  - first:
+      213: -3349901588424963380
+    second: Dishes_Background_Elements-5_4
+  - first:
+      213: 6314965090343657486
+    second: Dishes_Background_Elements-5_5
+  - first:
+      213: 3606707078701728367
+    second: Dishes_Background_Elements-5_6
+  - first:
+      213: 8547160822299232275
+    second: Dishes_Background_Elements-5_7
+  - first:
+      213: 3844333788546783159
+    second: Dishes_Background_Elements-5_8
+  - first:
+      213: -3346574399697426322
+    second: Dishes_Background_Elements-5_9
+  - first:
+      213: -4407657399284466555
+    second: Dishes_Background_Elements-5_10
+  - first:
+      213: -8878466999655843847
+    second: Dishes_Background_Elements-5_11
+  - first:
+      213: -3192310980392447130
+    second: Dishes_Background_Elements-5_12
+  - first:
+      213: -1352879579184956016
+    second: Dishes_Background_Elements-5_13
+  - first:
+      213: -4542576255858840533
+    second: Dishes_Background_Elements-5_14
+  - first:
+      213: 1666121333315991507
+    second: Dishes_Background_Elements-5_15
+  - first:
+      213: 7282402929381685348
+    second: Dishes_Background_Elements-5_16
+  - first:
+      213: -6942961349586336957
+    second: Dishes_Background_Elements-5_17
+  - first:
+      213: -2978728224103063294
+    second: Dishes_Background_Elements-5_18
+  - first:
+      213: -6246272847147096464
+    second: Dishes_Background_Elements-5_19
+  - first:
+      213: 7341018335781224232
+    second: Dishes_Background_Elements-5_20
+  - first:
+      213: 8565975768446325503
+    second: Dishes_Background_Elements-5_21
+  - first:
+      213: -7223997612030438368
+    second: Dishes_Background_Elements-5_22
+  - first:
+      213: -5904081367589287017
+    second: Dishes_Background_Elements-5_23
+  - first:
+      213: 960967001259565830
+    second: Dishes_Background_Elements-5_24
+  - first:
+      213: 5898734631129825163
+    second: Dishes_Background_Elements-5_25
+  - first:
+      213: 3240282732624227075
+    second: Dishes_Background_Elements-5_26
+  - first:
+      213: 3846232186482266436
+    second: Dishes_Background_Elements-5_27
+  - first:
+      213: 4783361862138295610
+    second: Dishes_Background_Elements-5_28
+  - first:
+      213: -2588257494105248213
+    second: Dishes_Background_Elements-5_29
+  - first:
+      213: -6330696471861068484
+    second: Dishes_Background_Elements-5_30
+  - first:
+      213: -2493142473700628388
+    second: Dishes_Background_Elements-5_31
+  - first:
+      213: -5720537439946727223
+    second: Dishes_Background_Elements-5_32
+  - first:
+      213: -5125825199969840992
+    second: Dishes_Background_Elements-5_33
+  - first:
+      213: 6431181126756713203
+    second: Dishes_Background_Elements-5_34
+  - first:
+      213: -7236193738133470424
+    second: Dishes_Background_Elements-5_35
+  - first:
+      213: 6119783296633204137
+    second: Dishes_Background_Elements-5_36
+  - first:
+      213: -6496797210006701562
+    second: Dishes_Background_Elements-5_37
+  - first:
+      213: 4917735208911675570
+    second: Dishes_Background_Elements-5_38
+  - first:
+      213: -1551389886912031340
+    second: Dishes_Background_Elements-5_39
+  - first:
+      213: 1291760846087433846
+    second: Dishes_Background_Elements-5_40
+  - first:
+      213: -951883589127138013
+    second: Dishes_Background_Elements-5_41
+  - first:
+      213: -7802838655906137434
+    second: Dishes_Background_Elements-5_42
+  - first:
+      213: -3845163114689867075
+    second: Dishes_Background_Elements-5_43
+  - first:
+      213: 4061294573545713932
+    second: Dishes_Background_Elements-5_44
+  - first:
+      213: -1962502859568612919
+    second: Dishes_Background_Elements-5_45
+  - first:
+      213: -3953025178406682925
+    second: Dishes_Background_Elements-5_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_0
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 2929
+        width: 48
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d720ad74ad40c1040800000000000000
+      internalID: 4619572653330137725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_1
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 2940
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b59edf20fdf73b0800000000000000
+      internalID: -5512442214935340274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_2
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 2938
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb8af4587a295f40800000000000000
+      internalID: 5717647898233703396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_3
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 2970
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f21f65f4b39812b0800000000000000
+      internalID: -5613574530096229640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_4
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 2923
+        width: 51
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccac96df042c281d0800000000000000
+      internalID: -3349901588424963380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_5
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 2929
+        width: 48
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e002de2aa4343a750800000000000000
+      internalID: 6314965090343657486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_6
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 2940
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6247ea9af89d0230800000000000000
+      internalID: 3606707078701728367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_7
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 2971
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318084bab7d9d9670800000000000000
+      internalID: 8547160822299232275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_8
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 2938
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7dc586631d95530800000000000000
+      internalID: 3844333788546783159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_9
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 2981
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e686e9b70549e81d0800000000000000
+      internalID: -3346574399697426322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_10
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 2889
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cf608b2fad4d2c0800000000000000
+      internalID: -4407657399284466555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_11
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 2838
+        width: 46
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f73c7fcd4959c480800000000000000
+      internalID: -8878466999655843847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_12
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 2885
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6631121b312a2b3d0800000000000000
+      internalID: -3192310980392447130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_13
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 2867
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dfccac03b993de0800000000000000
+      internalID: -1352879579184956016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_14
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 2826
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ce86086f685f0c0800000000000000
+      internalID: -4542576255858840533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_15
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 2889
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7fff076804f1710800000000000000
+      internalID: 1666121333315991507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_16
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 2838
+        width: 46
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4683f0561ea401560800000000000000
+      internalID: 7282402929381685348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_17
+      rect:
+        serializedVersion: 2
+        x: 2446
+        y: 2885
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343c3ac1075a5af90800000000000000
+      internalID: -6942961349586336957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_18
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 2886
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20128ef467e69a6d0800000000000000
+      internalID: -2978728224103063294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_19
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 2764
+        width: 46
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07621af80f7c059a0800000000000000
+      internalID: -6246272847147096464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_20
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 2743
+        width: 52
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f7ed1384980e560800000000000000
+      internalID: 7341018335781224232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_21
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 2770
+        width: 46
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2d8d0b39570e670800000000000000
+      internalID: 8565975768446325503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_22
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 2815
+        width: 49
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024d7ac32743fbb90800000000000000
+      internalID: -7223997612030438368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_23
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 2762
+        width: 47
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b86dff64d701ea0800000000000000
+      internalID: -5904081367589287017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_24
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 2764
+        width: 46
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603e2fe656a065d00800000000000000
+      internalID: 960967001259565830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_25
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 2743
+        width: 52
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fb9c8e4e38cd150800000000000000
+      internalID: 5898734631129825163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_26
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 2770
+        width: 46
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b26e14afbc7fc20800000000000000
+      internalID: 3240282732624227075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_27
+      rect:
+        serializedVersion: 2
+        x: 2536
+        y: 2815
+        width: 49
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44113fe9bcf806530800000000000000
+      internalID: 3846232186482266436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_28
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 2759
+        width: 41
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3577e0354ae16240800000000000000
+      internalID: 4783361862138295610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_29
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 2769
+        width: 47
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e2d94b589a41cd0800000000000000
+      internalID: -2588257494105248213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_30
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 2671
+        width: 43
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3df6eda919d428a0800000000000000
+      internalID: -6330696471861068484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_31
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 2733
+        width: 41
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58a2a02124966dd0800000000000000
+      internalID: -2493142473700628388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_32
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 2698
+        width: 43
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c027afc1819c90b0800000000000000
+      internalID: -5720537439946727223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_33
+      rect:
+        serializedVersion: 2
+        x: 2399
+        y: 2671
+        width: 43
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a05d0f63296dd8b0800000000000000
+      internalID: -5125825199969840992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_34
+      rect:
+        serializedVersion: 2
+        x: 2554
+        y: 2712
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2c7823925204950800000000000000
+      internalID: 6431181126756713203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_35
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 2643
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82306a85220e39b90800000000000000
+      internalID: -7236193738133470424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_36
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 2603
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ade03afb76dde450800000000000000
+      internalID: 6119783296633204137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_37
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 2645
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a3dc7eb5db6d5a0800000000000000
+      internalID: -6496797210006701562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_38
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 2590
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0ac920e1e4f3440800000000000000
+      internalID: 4917735208911675570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_39
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 2640
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49599721e1b587ae0800000000000000
+      internalID: -1551389886912031340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_40
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 2628
+        width: 44
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67eaccd35a14de110800000000000000
+      internalID: 1291760846087433846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_41
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 2580
+        width: 50
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3259d824bea3ac2f0800000000000000
+      internalID: -951883589127138013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_42
+      rect:
+        serializedVersion: 2
+        x: 2186
+        y: 2643
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa370b659fb6b390800000000000000
+      internalID: -7802838655906137434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_43
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 2603
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2d97d058c33aac0800000000000000
+      internalID: -3845163114689867075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_44
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 2615
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01f960a5ed9c5830800000000000000
+      internalID: 4061294573545713932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_45
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 2590
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c979b80c0ac3c4e0800000000000000
+      internalID: -1962502859568612919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dishes_Background_Elements-5_46
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 2640
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3def4e45b880429c0800000000000000
+      internalID: -3953025178406682925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dishes_Background_Elements-5_0: 4619572653330137725
+      Dishes_Background_Elements-5_1: -5512442214935340274
+      Dishes_Background_Elements-5_10: -4407657399284466555
+      Dishes_Background_Elements-5_11: -8878466999655843847
+      Dishes_Background_Elements-5_12: -3192310980392447130
+      Dishes_Background_Elements-5_13: -1352879579184956016
+      Dishes_Background_Elements-5_14: -4542576255858840533
+      Dishes_Background_Elements-5_15: 1666121333315991507
+      Dishes_Background_Elements-5_16: 7282402929381685348
+      Dishes_Background_Elements-5_17: -6942961349586336957
+      Dishes_Background_Elements-5_18: -2978728224103063294
+      Dishes_Background_Elements-5_19: -6246272847147096464
+      Dishes_Background_Elements-5_2: 5717647898233703396
+      Dishes_Background_Elements-5_20: 7341018335781224232
+      Dishes_Background_Elements-5_21: 8565975768446325503
+      Dishes_Background_Elements-5_22: -7223997612030438368
+      Dishes_Background_Elements-5_23: -5904081367589287017
+      Dishes_Background_Elements-5_24: 960967001259565830
+      Dishes_Background_Elements-5_25: 5898734631129825163
+      Dishes_Background_Elements-5_26: 3240282732624227075
+      Dishes_Background_Elements-5_27: 3846232186482266436
+      Dishes_Background_Elements-5_28: 4783361862138295610
+      Dishes_Background_Elements-5_29: -2588257494105248213
+      Dishes_Background_Elements-5_3: -5613574530096229640
+      Dishes_Background_Elements-5_30: -6330696471861068484
+      Dishes_Background_Elements-5_31: -2493142473700628388
+      Dishes_Background_Elements-5_32: -5720537439946727223
+      Dishes_Background_Elements-5_33: -5125825199969840992
+      Dishes_Background_Elements-5_34: 6431181126756713203
+      Dishes_Background_Elements-5_35: -7236193738133470424
+      Dishes_Background_Elements-5_36: 6119783296633204137
+      Dishes_Background_Elements-5_37: -6496797210006701562
+      Dishes_Background_Elements-5_38: 4917735208911675570
+      Dishes_Background_Elements-5_39: -1551389886912031340
+      Dishes_Background_Elements-5_4: -3349901588424963380
+      Dishes_Background_Elements-5_40: 1291760846087433846
+      Dishes_Background_Elements-5_41: -951883589127138013
+      Dishes_Background_Elements-5_42: -7802838655906137434
+      Dishes_Background_Elements-5_43: -3845163114689867075
+      Dishes_Background_Elements-5_44: 4061294573545713932
+      Dishes_Background_Elements-5_45: -1962502859568612919
+      Dishes_Background_Elements-5_46: -3953025178406682925
+      Dishes_Background_Elements-5_5: 6314965090343657486
+      Dishes_Background_Elements-5_6: 3606707078701728367
+      Dishes_Background_Elements-5_7: 8547160822299232275
+      Dishes_Background_Elements-5_8: 3844333788546783159
+      Dishes_Background_Elements-5_9: -3346574399697426322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
