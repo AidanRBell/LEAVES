@@ -1,8 +1,6 @@
 using UnityEngine;
 using UnityEngine.Tilemaps;
 using System.Collections.Generic;
-using UnityEngine.AI;
-using UnityEditor.ShaderKeywordFilter;
 
 // Reminder note: the invisible tile is 2 left of the snow tile
 

@@ -1,14 +1,13 @@
-using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 using System.Collections.Generic;
-using UnityEditor.U2D.Aseprite;
-using JetBrains.Annotations;
-using UnityEngine.AI;
-using Unity.VisualScripting;
+using System;
+using System.IO;
 
 public class DrivewayObstacleManager : MonoBehaviour
 {
+    [SerializeField] bool TESTING = false;
+
     Tilemap tilemap;
 
     [SerializeField] TileBase[] tiles;
@@ -17,28 +16,28 @@ public class DrivewayObstacleManager : MonoBehaviour
     [SerializeField] SnowManager snowManager;
 
     [SerializeField] Gulp gulp;
-    [SerializeField] Vector3Int gulpSpawn;
 
-    [SerializeField] int currTilemapDifficulty;
-    static string jsonFileTemplate = "drivewayTilemapsX.json"; // X = difficulty level: [1,5]
+    [SerializeField] int currDifficulty = 1;
 
-    /**
-     * Tilemap JSON structures:
-     *      - There are 5 json files, each holding tilemap loadouts matching the corresponding difficulty level:
-     *          1. drivewayTilemaps1.json
-     *          2. drivewayTilemaps2.json
-     *          3. drivewayTilemaps3.json
-     *          4. drivewayTilemaps4.json
-     *          5. drivewayTilemaps5.json
-     *      - Each json file will contain multiple Tilemap Loadouts
-     *      - Each Tilemap loadout consists of a List of DrivewayObstacle's
-     */
+    public enum DevState
+    {
+        saving,
+        loading,
+        neither
+    } public DevState devState;
 
     private void Start()
     {
         tilemap = GetComponent<Tilemap>();
 
-        LoadTilemap(1);
+        if (!TESTING) currDifficulty = PlayerPrefs.GetInt("Difficulty");
+        else
+        {
+            if (devState == DevState.saving)
+                SaveTilemapConfig();
+            else if (devState == DevState.loading)
+                LoadTilemapConfig();
+        }
     }
 
     void LoadObstacle(int tileIndex, Vector2Int spawnTile)
@@ -79,7 +78,7 @@ public class DrivewayObstacleManager : MonoBehaviour
 
     ObstacleTilemapConfig GetCurrentTilemapConfig(int difficulty, bool print)
     {
-        ObstacleTilemapConfig obstacleList = new ObstacleTilemapConfig();
+        ObstacleTilemapConfig config = new ObstacleTilemapConfig();
 
         for (int i = 0; i < 8; i++)
             for (int j = 0; j < 8; j++)
@@ -87,48 +86,83 @@ public class DrivewayObstacleManager : MonoBehaviour
                 Vector3Int cell = new Vector3Int(i, j, 0);
                 TileBase t = tilemap.GetTile(cell);
                 int x = GetTileIndex(t);
-                if (x > 0)
-                    obstacleList.obstacles.Add(new DrivewayObstacle(x, cell, sizes[x], tiles[x].name));
+                if (x > 1)
+                    config.obstacles.Add(new DrivewayObstacle(x, cell, sizes[x], tiles[x].name));
+                else if (x == 1)
+                    config.gulpSpawnPoint = cell;
             }
 
         if (print)
         {
-            foreach (DrivewayObstacle o in obstacleList.obstacles)
+            foreach (DrivewayObstacle o in config.obstacles)
                 Debug.Log(o.ToString());
         }
 
-        return obstacleList;
+        return config;
     }
 
-    void SaveTilemap()
+    void SaveTilemapConfig()
     {
+        if (currDifficulty < 1 || currDifficulty > 5)
+        {
+            Debug.LogError("current Tilemap Difficulty is invalid: " + currDifficulty);
+            return;
+        }    
 
+        string filePath = Application.dataPath + "/SaveData/drivewayObstacles" + currDifficulty.ToString() + ".sav";
+        string json = "";
+        if (!File.Exists(filePath))
+            File.Create(filePath);
+        else
+            json = File.ReadAllText(filePath);
+
+        TilemapConfigCollection collection = JsonUtility.FromJson<TilemapConfigCollection>(json);
+
+        if (collection == null || collection.configs == null || collection.configs.Count == 0)
+            collection = new TilemapConfigCollection();
+
+        ObstacleTilemapConfig newConfig = GetCurrentTilemapConfig(currDifficulty, false);
+        collection.configs.Add(newConfig);
+
+        json = JsonUtility.ToJson(collection);
+
+        File.WriteAllText(filePath, json);
+
+        Debug.Log("SAVES: driveway tilemap");
     }
 
-
-    /**
-     * Json Testing: heres how you would convert a single DrivewayObstacle to JSON, and JSON text to a DrivewayObstacle
-     */
-    //DrivewayObstacle ob = new DrivewayObstacle(1, Vector3Int.zero, new Vector2Int(2,1), "Bike - Horizontal");
-    //string json = JsonUtility.ToJson(ob);
-    //DrivewayObstacle frankenOb = JsonUtility.FromJson<DrivewayObstacle>(json);
-    void LoadTilemap(int difficulty)
+    void LoadTilemapConfig()
     {
-        ObstacleTilemapConfig obstacleList = GetCurrentTilemapConfig(-1, true); // dont keep, just for testing
         ClearTilemap();
+        CreateInvisibleBorder();
 
-        List<string> stringList = new List<string>();
-        stringList.Add("hello");
-        stringList.Add("new");
-        stringList.Add("world");
+        if (currDifficulty < 1 || currDifficulty > 5)
+        {
+            Debug.LogError("current Tilemap Difficulty is invalid: " + currDifficulty);
+            return;
+        }
 
-        string json = JsonUtility.ToJson(obstacleList, true);
-        Debug.Log(json);
+        string filePath = Application.dataPath + "/SaveData/drivewayObstacles" + currDifficulty.ToString() + ".sav";
+        string json = File.ReadAllText(filePath);
 
-        foreach (DrivewayObstacle o in obstacleList.obstacles)
+        TilemapConfigCollection collection = JsonUtility.FromJson<TilemapConfigCollection>(json);
+
+        if (collection == null || collection.configs == null || collection.configs.Count == 0)
+        {
+            Debug.LogError($"Unsuccessfully tried to load TilemapConfigCollection from {filePath}");
+            return;
+        }
+
+        int r = UnityEngine.Random.Range(0, collection.configs.Count);
+
+        ObstacleTilemapConfig config = collection.configs[r];
+
+        foreach (DrivewayObstacle o in config.obstacles)
             LoadObstacle(o.obstacleIndex, (Vector2Int)o.position);
 
-        CreateInvisibleBorder();
+        snowManager.initializeSnowTilesFromObstacles(tilemap);
+
+        gulp.Spawn(config.gulpSpawnPoint);
     }
 
 
@@ -177,10 +211,24 @@ public class DrivewayObstacleManager : MonoBehaviour
 
 }
 
+[Serializable]
+public class TilemapConfigCollection
+{
+    public List<ObstacleTilemapConfig> configs;
+
+    public TilemapConfigCollection()
+    {
+        configs = new List<ObstacleTilemapConfig>();
+    }
+}
+
+
+[Serializable]
 public class ObstacleTilemapConfig
 {
     public List<DrivewayObstacle> obstacles;
     public int difficulty = 1;
+    public Vector3Int gulpSpawnPoint;
 
     public ObstacleTilemapConfig()
     {
@@ -196,6 +244,7 @@ public class ObstacleTilemapConfig
         { difficulty = d; }
 }
 
+[Serializable]
 public class DrivewayObstacle
 {
     public string name;

@@ -1,6 +1,4 @@
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
-using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.Tilemaps;
 
 /**
@@ -125,12 +123,12 @@ public class Gulp : MonoBehaviour
 
         transform.position = obstacleTilemap.GetCellCenterWorld(cell);
         currCell = cell;
+
+        snow.RemoveSnowTile(cell);
     }
 
     void BumpIntoCollidable()
     {
-        Debug.Log("bumped");
-
         body.linearVelocity = Vector2.zero;
 
         currCell = obstacleTilemap.WorldToCell(body.position);
