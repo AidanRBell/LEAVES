@@ -1,268 +1,212 @@
+using JetBrains.Annotations;
+using NUnit.Framework;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using Unity.VisualScripting.Antlr3.Runtime.Tree;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class MinigameManager : MonoBehaviour
 {
-    [SerializeField] int minigameIndex = 0;
-    [SerializeField] int numOfMinigames = 8;
-
-    [SerializeField] Animator borderAnim;
-
-    public enum TimerStructure
-    {
-        SurviveTimer, // survive until the showTimer ends
-        CompleteBeforeTimer, // complete task before showTimer ends
-        NoTimer // minigame is won or lost based off minigame's logic
-    }
-    public TimerStructure timerStructure;
-
-    public enum MinigameStatus
-    {
-        playing,
-        minigamePaused,
-        timerPaused,
-        won,
-        lost
-    }
-    public MinigameStatus status;
-
-    int gameMode;
-
-    float maxPossibleTime = 16f;
-    public float timeToComplete = 5f;
-    float timerF;
-    float transDurr = -1; // time it takes to transition to next scene; -1 means transition should be instant
-    bool lost = false, won = false, paused = false;
-    int timerI;
-    int difficulty;
-
-    [SerializeField] Sprite[] leviSprites;
-
-    [SerializeField] GameObject border, backdropMasking, backdropMasked, leviTimer;
-
-    //public TextMeshProUGUI timerTMP, resultTMP;
-    //public GameObject resultTextObj, resultsBackdropObj, timerBackdropObj;
-
-    EndlessRun endlessRun;
-    StoryLevelRun storyRun;
-    MinigameColorScheme currColorScheme, nextColorScheme;
-
-    /** TO CREATE AND WRITE A NEW ENDLESS RUN TO JSON */
-    //endlessRun = new EndlessRun(4,0);
-    //string json = JsonUtility.ToJson(endlessRun);
-    //Debug.Log(json);
-    //File.WriteAllText(Application.dataPath + "/Assets/Scripts/JSON/endlessRun.json", json);
+    [SerializeField] MiddleMan middleMan; // script in the minigame that speaks with MinigameManager
+    [SerializeField] static int mGOffset;
+    [SerializeField] static int minigameCount = 25;
+    public GameData data;
+    public MinigameSpecifics specifics;
 
     private void Start()
     {
-        gameMode = PlayerPrefs.GetInt("GameMode");
-        gameMode = 0; // !!! TESTING: DONT KEEP THIS !!!
-        if (gameMode == 0) //endless
-        {
-            string json = File.ReadAllText(Application.dataPath + "/Assets/Scripts/JSON/endlessRun.json");
-            endlessRun = JsonUtility.FromJson<EndlessRun>(json);
-            difficulty = endlessRun.difficulty;
-
-            json = File.ReadAllText(Application.dataPath + "/Assets/Scripts/JSON/colorSchemes.json");
-            AllColorSchemes allSchemes = JsonUtility.FromJson<AllColorSchemes>(json);
-            int i = endlessRun.minigameOrder[endlessRun.index+1]; // the index of the minigame to be played next
-            nextColorScheme = allSchemes.getColorScheme(i);
-
-            //nextColorScheme = 
-
-
-
-
-        }
-        else if (gameMode >= 1 && gameMode <= 3) // story level
-        {
-            string jsonFile = File.ReadAllText(Application.dataPath + "/Assets/Scripts/JSON/level" + gameMode + ".json");
-            storyRun = JsonUtility.FromJson<StoryLevelRun>(jsonFile);
-        }
-
-        if (timeToComplete > maxPossibleTime)
-            timeToComplete = maxPossibleTime;
-
-        border.SetActive(true);
-        
-        backdropMasking.SetActive(true);
-        backdropMasked.SetActive(true);
-
-        if (timerStructure == TimerStructure.NoTimer) // minigame has no showTimer
-        {
-            leviTimer.SetActive(false);
-        }
-        else // minigame has a showTimer
-        {
-            timerF = timeToComplete;
-            timerI = (int) timerF;
-            setLeviTimerSprite(timerI);
-        }
+        if (middleMan != null && middleMan.isMinigame)
+            SetUpMinigame();
     }
 
-    public void setMinigameDuration(int dur)
+    public void NewGame(int gameMode)
     {
-        if (timerStructure == TimerStructure.NoTimer) return;
-
-        timerI = dur;
-        timerF = dur;
+        data = new GameData(gameMode);
+        data.SaveData();
+        SceneManager.LoadScene(data.order.minigameList[0].id + mGOffset);
     }
 
-
-    private void FixedUpdate()
+    private void SetUpMinigame() // ensure this accounts for LEVEL 4
     {
-        if (paused) return;
+        string dataJson = File.ReadAllText("gameData.json");
+        string specificsJson = File.ReadAllText("gameData.json");
 
-        if (timerStructure != TimerStructure.NoTimer && status == MinigameStatus.playing) // has a showTimer, and game isn't over
-        {
-            if (timerF >= 0) // minigame is still being played
-            {
-                if (Mathf.CeilToInt(timerF) != timerI)
-                {
-                    timerI = Mathf.CeilToInt(timerF);
-                    setLeviTimerSprite(timerI);
-                }
+        data = JsonUtility.FromJson<GameData>(dataJson);
 
-                timerF -= Time.fixedDeltaTime;
-            }
-            else // 
-            {
-                timerF = 0;
-                timerI = 0;
-                setLeviTimerSprite(timerI);
-                
-                if (timerStructure == TimerStructure.CompleteBeforeTimer)
-                    LoseCondition();
-                else if (timerStructure == TimerStructure.SurviveTimer)
-                    WinCondition();
-            }
+        MinigameSpecificsWrapper specWrapper = JsonUtility.FromJson<MinigameSpecificsWrapper>(specificsJson);
 
-        }
+        int x = data.streak % minigameCount;
+        Minigame m = data.order.minigameList[x]; // this gives us the current minigame's ID and difficulty
+
+        specifics = specWrapper.minigames[m.id]; // gets the specifics of the current minigame
+
+        // get color pallette
+        // set minigame difficulty
+        // get timer structure
+        // get timer if timerStructure != noTimer
+    }
+
+    // called at the start of each minigame
+    public void LoadData()
+    {
+        string json = File.ReadAllText("gameData.json");
+        data = JsonUtility.FromJson<GameData>(json);
+    }
+
+    public void WinCondition(float waitTimer)
+    {
+
+    }
+
+    public void LoseCondition(float waitTimer)
+    {
 
     }
 
     public void WinCondition()
     {
-        if (status == MinigameStatus.won || status == MinigameStatus.lost) return; // Win/Lose Condition was already called.
-        else if (status == MinigameStatus.minigamePaused)
-        {
-            Debug.LogError("ERROR: Minigame was won/lost while paused (shouldn't be possible)");
-            return;
-        }
-
-        status = MinigameStatus.won;
-
-        int s = PlayerPrefs.GetInt("Streak");
-        PlayerPrefs.SetInt("Streak", s + 1); // increase the current streak by one
-
-        Debug.Log("LOSE");
-
-        int next = 1; // SHOULD INSTEAD BE THE NEXT MINIGAME
-        StartCoroutine(WaitToLoad(next)); // wait to load scene 1 (in between scene)
-    }
-
-    public void WinCondition(float _transDurr)
-    {
-        if (status == MinigameStatus.won || status == MinigameStatus.lost) return; // Win/Lose Condition was already called.
-        else if (status == MinigameStatus.minigamePaused)
-        {
-            Debug.LogError("ERROR: Minigame was won/lost while paused (shouldn't be possible)");
-            return;
-        }
-
-        if (_transDurr < 0) transDurr = 0;
-        else transDurr = _transDurr;
-
-        status = MinigameStatus.won;
-
-        int s = PlayerPrefs.GetInt("Streak");
-        PlayerPrefs.SetInt("Streak", s + 1); // increase the current streak by one
-
-        Debug.Log("LOSE");
-
-        int next = 1; // SHOULD INSTEAD BE THE NEXT MINIGAME
-        StartCoroutine(WaitToLoad(next)); // wait to load scene 1 (in between scene)
+        WinCondition(1f);
     }
 
     public void LoseCondition()
     {
-        if (status == MinigameStatus.won || status == MinigameStatus.lost) return; // Win/Lose Condition was already called.
-        else if (status == MinigameStatus.minigamePaused)
+        LoseCondition(1f);
+    }
+
+    public void SetUpColorPallette(int minigameIndex)
+    {
+
+    }
+}
+
+[Serializable]
+public class GameData
+{
+    public int gameMode;
+    public int streak;
+    public int lives;
+    public MinigameOrder order;
+
+    public GameData(int mode)
+    {
+        gameMode = mode;
+        streak = 0;
+        lives = 4;
+        order = new MinigameOrder();
+        LoadOrder();
+    }
+
+    public void SaveData()
+    {
+        string json = JsonUtility.ToJson(this);
+        File.WriteAllText("gameData.json", json);
+    }
+
+    public void LoadOrder()
+    {
+        if (gameMode < 0 || gameMode > 4)
         {
-            Debug.LogError("ERROR: Minigame was won/lost while paused (shouldn't be possible)");
-            return;
+            Debug.LogError($"Game Mode isn't in range [0,4]: {this.gameMode}");
+            gameMode = 0;
         }
 
-        status = MinigameStatus.lost;
+        order = new MinigameOrder();
 
-        int l = PlayerPrefs.GetInt("Lives");
-        PlayerPrefs.SetInt("Lives", l - 1); // decrease lives by one
-        
-        Debug.Log("LOSE");
-
-        int next = 1; // SHOULD INSTEAD BE THE NEXT MINIGAME
-        StartCoroutine(WaitToLoad(next)); // wait to load scene 1 (in between scene)
-    }
-
-    public void LoseCondition(float _transDurr)
-    {
-        if (status == MinigameStatus.won || status == MinigameStatus.lost) return; // Win/Lose Condition was already called.
-        else if (status == MinigameStatus.minigamePaused)
-        {
-            Debug.LogError("ERROR: Minigame was won/lost while paused (shouldn't be possible)");
-            return;
-        }
-
-        if (_transDurr < 0) transDurr = 0;
-        else transDurr = _transDurr;
-
-        status = MinigameStatus.lost;
-        
-        int l = PlayerPrefs.GetInt("Lives");
-        PlayerPrefs.SetInt("Lives", l - 1); // decrease lives by one
-        
-        Debug.Log("LOSE");
-
-        int next = 1; // SHOULD INSTEAD BE THE NEXT MINIGAME
-        StartCoroutine(WaitToLoad(next)); // wait to load scene 1 (in between scene)
-    }
-
-
-    IEnumerator WaitToLoad(int scene)
-    {
-        if (transDurr < 0) transDurr = 1;
-
-        yield return new WaitForSeconds(transDurr); // wait 1 sec
-        SceneManager.LoadScene(scene); // load scene
-    }
-
-    public void PauseTimer(bool isPaused)
-    {
-        if (isPaused) status = MinigameStatus.timerPaused;
-        else status = MinigameStatus.playing;
-    }
-
-    public void PauseMinigame(bool isPaused)
-    {
-        if (isPaused)
-        {
-            Time.timeScale = 0f;
-            status = MinigameStatus.minigamePaused;
-        }
+        if (gameMode == 0)
+            order.RandomizeEndlessOrder(streak/25);
+        else if (gameMode >= 1 && gameMode <= 3)
+            order = JsonUtility.FromJson<MinigameOrder>("level" + this.gameMode.ToString() + ".json");
         else
-        {
-            Time.timeScale = 1f;
-            status = MinigameStatus.playing;
-        }
-    }
-
-    private void setLeviTimerSprite(int spriteIndex)
-    {
-        leviTimer.GetComponent<Image>().sprite = leviSprites[spriteIndex];
+            order.AddMinigame(25, 1);
+            
     }
 
 }
+
+[Serializable]
+public class MinigameOrder
+{
+    public List<Minigame> minigameList;
+
+    public MinigameOrder()
+    {
+        minigameList = new List<Minigame>();
+    }
+
+    public void RandomizeEndlessOrder(int diff)
+    {
+        List<Minigame> rOrder = new List<Minigame>(); // INCOMPLETE
+    }
+
+    public void AddMinigame(int index, int diff)
+    {
+        minigameList.Add(new Minigame(index, diff));
+    }
+}
+
+[Serializable]
+public class Minigame
+{
+    public int id;
+    public int difficulty;
+
+    public Minigame(int index, int diff)
+    {
+        if (diff < 1 || diff > 5)
+        {
+            Debug.LogError("initialized minigame difficulty isn't within [1,5]: " + diff);
+            difficulty = 1;
+        }
+        else
+            difficulty = diff;
+
+        if (index < 1 || index < 25)
+        {
+            Debug.LogError("initialized minigame index isn't within [1,25]: " + index);
+            id = 1;
+        }
+        else
+            id = index;
+    }
+}
+
+
+public class MinigameSpecificsWrapper
+{
+    public List<MinigameSpecifics> minigames;
+
+    public void MinigameSpecifics()
+    {
+        minigames = new List<MinigameSpecifics>();
+    }
+}
+
+public class MinigameSpecifics
+{
+    int index;
+    string tagLine;
+    string logoFileName;
+    string songFileName;
+    Color primaryColor;
+    Color secondaryColor;
+    int timerStructure; // 0 = none, 1 = completeBefore, 2 = surviveUntil
+    float[] timersByDifficulty;
+
+    public MinigameSpecifics
+        (int index, string tagline, string logoFileName, string songFileName,
+         Color primary, Color secondary, int timerStruct, float[] timersByDifficulty)
+    {
+        this.index = index;
+        this.tagLine = tagline;
+        this.logoFileName = logoFileName;
+        this.songFileName = songFileName;
+        this.primaryColor = primary;
+        this.secondaryColor = secondary;
+        this.timerStructure = timerStruct;
+        this.timersByDifficulty = timersByDifficulty;
+    }
+} 

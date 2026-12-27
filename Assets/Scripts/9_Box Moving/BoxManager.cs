@@ -6,7 +6,7 @@ public class BoxManager : MonoBehaviour
     public MinigameManager minigameManager;
     public SpriteRenderer soloBoxSpriteRend;
     
-    public Sprite[] soloBoxSpritesRBGY; // order should be RBGY
+    public Sprite[] soloBoxSpritesRBGY; // minigameList should be RBGY
 
     public enum BoxColor
     {

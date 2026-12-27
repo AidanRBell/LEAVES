@@ -112,8 +112,8 @@ public class Parker2 : MonoBehaviour
     {
         if (onGround && !hit)
         {
-            anim.SetTrigger("Jump");
-            pocoAnim.SetTrigger("Jump");
+            anim.SetTrigger("JumpSquat");
+            pocoAnim.SetTrigger("JumpSquat");
         }
     }
 
@@ -125,6 +125,6 @@ public class Parker2 : MonoBehaviour
     void AirStall()
     {
         body.AddForce(new Vector2(0,airStallForce));
-        airStallTimer -= Time.deltaTime;
+        airStallTimer -= Time.fixedDeltaTime;
     }
 }

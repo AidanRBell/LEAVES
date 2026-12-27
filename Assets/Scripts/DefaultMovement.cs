@@ -66,7 +66,7 @@ public class DefaultMovement : MonoBehaviour
         controls.Player.Down.performed += ctx => down = true;
         controls.Player.Down.canceled += ctx => down = false;
 
-        //controls.Player.Action.performed += Jump;
+        //controls.Player.Action.performed += JumpSquat;
 
         controls.Player.Action.performed += ctx => action = true;
         controls.Player.Action.canceled += ctx => action = false;
@@ -89,7 +89,7 @@ public class DefaultMovement : MonoBehaviour
         controls.Player.Action.performed -= ctx => action = true;
         controls.Player.Action.canceled -= ctx => action = false;
 
-        //controls.Player.Action.performed -= Jump;
+        //controls.Player.Action.performed -= JumpSquat;
 
         controls.Disable();
     }

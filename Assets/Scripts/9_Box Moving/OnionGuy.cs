@@ -137,7 +137,7 @@ public class OnionGuy : MonoBehaviour
 
         airStallTimer = maxAirStallTime;
 
-        anim.SetTrigger("Jump");
+        anim.SetTrigger("JumpSquat");
     }
 
     // Called at the end of the jumpsquat animation

@@ -147,7 +147,7 @@ public class Cashmere : MonoBehaviour
     {
         /**
          * luminated = Awake
-         * Set random awake time
+         * Follow random awake time
          * Cats eyes are open
          * Ask Peanea if he has made any moves in its buffer frame
          * 
