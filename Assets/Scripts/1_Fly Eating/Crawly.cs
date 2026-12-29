@@ -76,6 +76,8 @@ public class Crawly : MonoBehaviour
     {
         bulbDetect = Physics2D.OverlapBox(lightbulbRestPosTransform.position, boxSize, 0f);
 
+        //bulbDetect.gameObject.layer
+
         if (bulbDetect != null && bulbDetect.tag == lightbulbTag)
         {
             BecomeLit(bulbDetect.transform);

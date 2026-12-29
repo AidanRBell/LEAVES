@@ -29,7 +29,7 @@ public class Paddy : MonoBehaviour
 
     void Update()
     {
-        //if (TESTING) Debug.Log(cookLevel);
+        //if (DEVELOPING_MINIGAME) Debug.Log(cookLevel);
 
         if (keepCooking)
         {

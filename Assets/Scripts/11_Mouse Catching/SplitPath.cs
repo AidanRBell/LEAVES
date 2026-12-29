@@ -9,12 +9,12 @@ public class SplitPath : MonoBehaviour
     // Used at the start
     public int RandomNeighborIndex()
     {
-        return neighbours[Random.Range(0, neighbours.Length)]; // random index of a neighbour
+        return neighbours[Random.Range(0, neighbours.Length)]; // random indexInMGOrder of a neighbour
     }
 
     /**
-     * Returns a random neighbours index
-     * If the random index chosen is the same as the previous (prev) index the mouse just came from either
+     * Returns a random neighbours indexInMGOrder
+     * If the random indexInMGOrder chosen is the same as the previous (prev) indexInMGOrder the mouse just came from either
      *      - canRepeat = true, then a coin flip is done to determine if we repeat the space or not
      *      - canRepeat = false, then the proceeding neighbour is chosen.
      */

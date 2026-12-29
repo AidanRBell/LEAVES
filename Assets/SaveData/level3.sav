@@ -1,0 +1,100 @@
+{
+    "minigameList": [
+        {
+            "index": 16,
+            "difficulty": 0
+        },
+        {
+            "index": 16,
+            "difficulty": 1
+        },
+        {
+            "index": 16,
+            "difficulty": 2
+        },
+        {
+            "index": 17,
+            "difficulty": 0
+        },
+        {
+            "index": 17,
+            "difficulty": 1
+        },
+        {
+            "index": 17,
+            "difficulty": 2
+        },
+        {
+            "index": 18,
+            "difficulty": 0
+        },
+        {
+            "index": 18,
+            "difficulty": 1
+        },
+        {
+            "index": 18,
+            "difficulty": 2
+        },
+        {
+            "index": 19,
+            "difficulty": 0
+        },
+        {
+            "index": 19,
+            "difficulty": 1
+        },
+        {
+            "index": 19,
+            "difficulty": 2
+        },
+        {
+            "index": 20,
+            "difficulty": 0
+        },
+        {
+            "index": 20,
+            "difficulty": 1
+        },
+        {
+            "index": 20,
+            "difficulty": 2
+        },
+        {
+            "index": 21,
+            "difficulty": 0
+        },
+        {
+            "index": 21,
+            "difficulty": 1
+        },
+        {
+            "index": 21,
+            "difficulty": 2
+        },
+        {
+            "index": 22,
+            "difficulty": 0
+        },
+        {
+            "index": 22,
+            "difficulty": 1
+        },
+        {
+            "index": 22,
+            "difficulty": 2
+        },
+        {
+            "index": 23,
+            "difficulty": 0
+        },
+        {
+            "index": 23,
+            "difficulty": 1
+        },
+        {
+            "index": 23,
+            "difficulty": 2
+        }
+    ]
+}

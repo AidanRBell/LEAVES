@@ -1,0 +1,511 @@
+{
+    "specifics": [
+        {
+            "index": 0,
+            "tagLine": "INSTALL LIGHTBULBS",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.6698113083839417,
+                "g": 0.6081364154815674,
+                "b": 0.36966001987457278,
+                "a": 1.0
+            },
+            "secondaryColor": {
+                "r": 0.7924528121948242,
+                "g": 0.6167675256729126,
+                "b": 0.6531162261962891,
+                "a": 1.0
+            },
+            "timerStructure": 1,
+            "timersByDifficulty": [
+                13.0,
+                11.0,
+                9.0,
+                7.0,
+                6.0,
+                5.0
+            ]
+        },
+        {
+            "index": 1,
+            "tagLine": "LOAD THE DISHWASHER",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {-
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 2,
+            "tagLine": "FILE TAXES",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 3,
+            "tagLine": "SORT LAUNDRY",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 4,
+            "tagLine": "WALK THE DOG",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 5,
+            "tagLine": "TAKE OUT THE TRASH",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 6,
+            "tagLine": "BREAK HIS FAST",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 7,
+            "tagLine": "FEED THE CAT",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 8,
+            "tagLine": "PUT IN STORAGE",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 9,
+            "tagLine": "COLLECT MAIL",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 10,
+            "tagLine": "CATCH THOSE MICE",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 11,
+            "tagLine": "HAND OUT RESUMES",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 12,
+            "tagLine": "DUST SHELVES",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 13,
+            "tagLine": "SWEEP SWEEP SWEEP",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 14,
+            "tagLine": "REARRANGING FURNITURE",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 15,
+            "tagLine": "SPREAD BED SHEETS",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 16,
+            "tagLine": "SCRUB THE TOILET",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 17,
+            "tagLine": "CLEAN THE BATHTUB",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 18,
+            "tagLine": "EXTERMINATE MOLD",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 19,
+            "tagLine": "IRON CLOTHES",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 20,
+            "tagLine": "PAINT THE WALL",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 21,
+            "tagLine": "SHOVEL THE DRIVEWAY",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 22,
+            "tagLine": "MOP THE FLOOR",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 23,
+            "tagLine": "CHOP WOOD",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        },
+        {
+            "index": 24,
+            "tagLine": "WATER THE PLANTS",
+            "logoFileName": "",
+            "songFileName": "",
+            "primaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "secondaryColor": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            },
+            "timerStructure": 0,
+            "timersByDifficulty": []
+        }
+    ]
+}

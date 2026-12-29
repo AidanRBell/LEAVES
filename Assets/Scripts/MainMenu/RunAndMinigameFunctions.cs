@@ -98,7 +98,7 @@ public class MinigameColorScheme
 
     //    if (gameMode == 0)
     //    {
-    //        next = endlessRun.minigameOrder[endlessRun.index + 1];
+    //        next = endlessRun.minigameOrder[endlessRun.indexInMGOrder + 1];
     //        diff = endlessRun.difficulty;
     //        nextColorScheme = getColorScheme(next);
     //    }

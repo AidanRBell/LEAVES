@@ -12,6 +12,9 @@ public class MainMenu : MonoBehaviour
     private void OnEnable()
     {
         enableControls();
+
+        GameData d = new GameData(4);
+        d.EraseGameDataJson();
     }
 
     private void OnDisable()
@@ -19,57 +22,55 @@ public class MainMenu : MonoBehaviour
         disableControls();
     }
 
+    private void OnDestroy()
+    {
+        
+    }
+
     private void enableControls()
     {
         controls = new PlayerControls();
         controls.Enable();
 
-        controls.Player.Action.performed += Begin;
+        controls.Player.Action.performed += PlayEndless;
         controls.Player.Pause.performed += Quit;
     }
 
     private void disableControls()
     {
-        controls.Player.Action.performed -= Begin;
+        controls.Player.Action.performed -= PlayEndless;
         controls.Player.Pause.performed -= Quit;
 
         controls.Disable();
     }
 
-    private void Begin(InputAction.CallbackContext context)
+    private void PlayEndless(InputAction.CallbackContext context)
     {
-        PlayerPrefs.SetInt("Lives", 3);
-        PlayerPrefs.SetInt("Streak", 0);
+        GameData data = new GameData(0);
+        data.SaveData();
+        int firstMG = data.order.minigameList[0].index + MinigameManager.mGOffset;
 
-        NewEndlessRun();
-
-        StartCoroutine(WaitToBegin());
+        StartCoroutine(WaitToBegin(firstMG, 1f));
     }
 
-    IEnumerator WaitToBegin()
+    private void PlayLevel(int level)
     {
-        yield return new WaitForSeconds(1f); // wait 1 sec
-        SceneManager.LoadScene(1); // loads the in between scene
+        GameData data = new GameData(level);
+        data.SaveData();
+        int firstMG = data.order.minigameList[0].index + MinigameManager.mGOffset;
+
+        StartCoroutine(WaitToBegin(firstMG, 1f));
+    }
+
+    IEnumerator WaitToBegin(int firstSceneIndex, float timeToWait)
+    {
+        yield return new WaitForSeconds(timeToWait); // wait 1 sec
+        SceneManager.LoadScene(firstSceneIndex); // loads the in between scene
     }
 
     private void Quit(InputAction.CallbackContext context)
     {
         Application.Quit();
-    }
-
-    void NewEndlessRun()
-    {
-        EndlessRun run = new EndlessRun(24,4,0,0);
-
-        string json = JsonUtility.ToJson(run);
-        Debug.Log(json);
-
-        File.WriteAllText(Application.dataPath + "/Assets/Scripts/JSON/endlessRun.json", json);
-    }
-
-    void NewStoryLevelRun(int level)
-    {
-
     }
 
 }

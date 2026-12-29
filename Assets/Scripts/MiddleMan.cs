@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class MiddleMan : MonoBehaviour
+public abstract class MiddleMan : MonoBehaviour
 {
-    public bool isMinigame = false;
+    protected int difficulty;
+
+    public abstract void setDifficulty(int diff);
 }

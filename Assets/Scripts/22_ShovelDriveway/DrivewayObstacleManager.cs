@@ -262,7 +262,7 @@ public class DrivewayObstacle
 
     public override string ToString()
     {
-        return $"{name} (index={obstacleIndex}) at cell {position.ToString()} with size {size.ToString()}";
+        return $"{name} (indexInMGOrder={obstacleIndex}) at cell {position.ToString()} with size {size.ToString()}";
     }
 }
 

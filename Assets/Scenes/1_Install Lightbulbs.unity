@@ -714,12 +714,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b18ec5652cd290845bc9641518cf6efd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  minigameIndex: 0
-  numOfMinigames: 8
-  borderAnim: {fileID: 0}
-  timerStructure: 1
-  status: 0
-  timeToComplete: 5
+  borderPeices:
+  - {fileID: 39304161}
+  - {fileID: 597075258}
+  - {fileID: 1227726750}
+  - {fileID: 1217747348}
+  backdropMasking: {fileID: 1828919620}
+  backdropMasked: {fileID: 903012212}
+  levi: {fileID: 2072613817}
   leviSprites:
   - {fileID: 21300000, guid: 8900ff22f8708c14291eb439183da24d, type: 3}
   - {fileID: 21300000, guid: bfc623cf96e32df4792d908cac0739f1, type: 3}
@@ -738,10 +740,13 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 4045f63ce3f405045a01eff27f2f0184, type: 3}
   - {fileID: 21300000, guid: 51e15550c7b9c914aa55122372a7b1cf, type: 3}
   - {fileID: 21300000, guid: 255f97fc42413c144961c5dbec44c89f, type: 3}
-  border: {fileID: 372227875}
-  backdropMasking: {fileID: 1828919620}
-  backdropMasked: {fileID: 903012212}
-  leviTimer: {fileID: 2072613817}
+  middleMan: {fileID: 1874316050}
+  maxPossibleTime: 16
+  transitionTime: 1
+  DEVELOPING_MINIGAME: 1
+  devTimerStruct: 1
+  devTimerDurr: 10
+  devDifficulty: 0
 --- !u!1 &284637266
 GameObject:
   m_ObjectHideFlags: 0
@@ -908,7 +913,7 @@ MonoBehaviour:
   - {fileID: 1176269639}
   - {fileID: 1362041945}
   bulbsInstalled: 0
-  minigameManager: {fileID: 2131027288}
+  minigameManager: {fileID: 0}
 --- !u!50 &355189517
 Rigidbody2D:
   serializedVersion: 5
@@ -3851,10 +3856,10 @@ RectTransform:
   m_Children:
   - {fileID: 1828919621}
   - {fileID: 903012213}
-  - {fileID: 1217747349}
-  - {fileID: 597075259}
   - {fileID: 39304162}
+  - {fileID: 597075259}
   - {fileID: 1227726751}
+  - {fileID: 1217747349}
   m_Father: {fileID: 255543037}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -3914,6 +3919,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1874316049}
+  - component: {fileID: 1874316050}
   m_Layer: 0
   m_Name: Crawly Manager
   m_TagString: Untagged
@@ -3939,6 +3945,26 @@ Transform:
   - {fileID: 1739994233}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1874316050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1874316047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94541635235eb3e4386ffa274ab1fd8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  crawlies: []
+  crawlySpeedsByDifficulty:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
 --- !u!1 &1891910113
 GameObject:
   m_ObjectHideFlags: 0
@@ -4294,90 +4320,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2072613817}
   m_CullTransparentMesh: 1
---- !u!1001 &2131027287
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 4.7691884
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.6239251
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.022799961
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4269416161719509457, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4513577498575149987, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_Name
-      value: Minigame Manager
-      objectReference: {fileID: 0}
-    - target: {fileID: 4513577498575149987, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5803636143595137123, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: maxTime
-      value: 9
-      objectReference: {fileID: 0}
-    - target: {fileID: 5803636143595137123, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: hasTimer
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5803636143595137123, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-      propertyPath: timerStructure
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
---- !u!114 &2131027288 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5803636143595137123, guid: b8a31eac37ef56643bd778585230fc4e, type: 3}
-  m_PrefabInstance: {fileID: 2131027287}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b18ec5652cd290845bc9641518cf6efd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4385,7 +4327,6 @@ SceneRoots:
   - {fileID: 365557032}
   - {fileID: 355189514}
   - {fileID: 1874316049}
-  - {fileID: 2131027287}
   - {fileID: 990591695}
   - {fileID: 979629529}
   - {fileID: 656491924}

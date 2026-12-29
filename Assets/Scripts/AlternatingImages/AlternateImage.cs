@@ -72,7 +72,7 @@ public class AlternateImage : MonoBehaviour
 
             qi.Enqueue(r);
 
-            //if (TESTING) Debug.Log(r);
+            //if (DEVELOPING_MINIGAME) Debug.Log(r);
         }
 
         return qi;
