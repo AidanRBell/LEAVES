@@ -1,16 +1,23 @@
+using NUnit.Framework.Interfaces;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 public class Crawly : MonoBehaviour
 {
-    [TagSelector] public string crawlyTag, stageTag, lightbulbTag;
+    //[TagSelector] public string crawlyTag, stageTag, lightbulbTag;
 
+    [SerializeField] LayerMask crawlyLayer, stageLayer, lightbulbLayer;
+
+    [SerializeField] CrawlyManager manager;
+
+    public int id;
     public bool isLit = false;
 
     float heightPos;
 
     int dirWalking = 1;
-    [SerializeField] float crawlTime, maxCrawlSpeed, crawlDist;
+
+    public float crawlTime, maxCrawlSpeed, crawlDist;
     Vector2 vel;
 
     [SerializeField] Transform lightbulbRestPosTransform;
@@ -23,9 +30,9 @@ public class Crawly : MonoBehaviour
     Rigidbody2D body;
     Animator anim;
 
-    private void Start()
+    public void DelayedStart()
     {
-        int r = Random.Range(0,1); // picks either 0 or 1
+        int r = Random.Range(0, 1); // picks either 0 or 1
         if (r == 0) r = -1;
         dirWalking = r;
 
@@ -41,18 +48,11 @@ public class Crawly : MonoBehaviour
     {
         if (!isLit)
         {
-            DetectLightbulb();
-            Crawl();
-        }
+            if (!DetectLightbulb())
+                Crawl();
 
-        
-    }
-
-    private void Update()
-    {
-        if (!isLit && closeEnough(transform.position, targetDest, 0.05f))
-        {
-            setTargetDest();
+            if (closeEnough(transform.position, targetDest, 0.05f))
+                setTargetDest();
         }
     }
 
@@ -76,23 +76,21 @@ public class Crawly : MonoBehaviour
     {
         bulbDetect = Physics2D.OverlapBox(lightbulbRestPosTransform.position, boxSize, 0f);
 
-        //bulbDetect.gameObject.layer
-
-        if (bulbDetect != null && bulbDetect.tag == lightbulbTag)
+        if (bulbDetect != null && (lightbulbLayer & (1 << bulbDetect.gameObject.layer)) != 0)
         {
             BecomeLit(bulbDetect.transform);
             return true;
         }
+
         return false;
     }
 
     private void OnDrawGizmos()
     {
-        // Green = nothing detected
-        // Red = something detected
+        // green = nothing detected
+        // red = something detected
         Gizmos.color = (bulbDetect != null) ? Color.red : Color.green;
 
-        // Draw the overlap box isOn the XY plane
         Gizmos.DrawWireCube(lightbulbRestPosTransform.position, boxSize);
     }
 
@@ -131,12 +129,15 @@ public class Crawly : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == crawlyTag || collision.gameObject.tag == stageTag) // collided with another crawly or one of the boundaryLayer
+        if (((crawlyLayer | stageLayer) & (1 << collision.gameObject.layer)) != 0)
             turnAround();
-        else if (collision.gameObject.tag == lightbulbTag)
-        {
-            BecomeLit(collision.transform);
-        }
+
+        //if (collision.gameObject.tag == crawlyTag || collision.gameObject.tag == stageTag) // collided with another crawly or one of the boundaryLayer
+        //    turnAround();
+        //else if (collision.gameObject.tag == lightbulbTag)
+        //{
+        //    BecomeLit(collision.transform);
+        //}
     }
 
 }

@@ -312,9 +312,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12c7bb1a4646a7e49bec6deb5f764bd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  crawlyTag: Crawly
-  stageTag: Stage
-  lightbulbTag: Lightbulb
+  crawlyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  stageLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  lightbulbLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  manager: {fileID: 0}
+  id: 0
   isLit: 0
   crawlTime: 0.5
   maxCrawlSpeed: 100
@@ -3348,9 +3356,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12c7bb1a4646a7e49bec6deb5f764bd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  crawlyTag: Crawly
-  stageTag: Stage
-  lightbulbTag: Lightbulb
+  crawlyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  stageLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  lightbulbLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  manager: {fileID: 0}
+  id: 0
   isLit: 0
   crawlTime: 0.5
   maxCrawlSpeed: 100
@@ -3638,9 +3654,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12c7bb1a4646a7e49bec6deb5f764bd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  crawlyTag: Crawly
-  stageTag: Stage
-  lightbulbTag: Lightbulb
+  crawlyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  stageLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  lightbulbLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  manager: {fileID: 0}
+  id: 0
   isLit: 0
   crawlTime: 0.5
   maxCrawlSpeed: 100
@@ -3957,8 +3981,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94541635235eb3e4386ffa274ab1fd8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  crawlies: []
-  crawlySpeedsByDifficulty:
+  crawlies:
+  - {fileID: 1550155502}
+  - {fileID: 102218713}
+  - {fileID: 1739994236}
+  numOfCrawliesPerDifficulty: 010000000200000003000000030000000300000003000000
+  maxSpeedByDifficulty:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  crawlTimeByDifficulty:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  crawlDistByDifficulty:
   - 0
   - 0
   - 0

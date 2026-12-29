@@ -37,8 +37,8 @@ public class Sweeper : MonoBehaviour
         left, // Dir = 0
         down, // Dir = 1
         right, // Dir = 2
-        won, // GameState = 1
-        lost // GameState = -1
+        won, // TurnipState = 1
+        lost // TurnipState = -1
     } [SerializeField] SweepState state;
 
     void Update()
@@ -120,7 +120,7 @@ public class Sweeper : MonoBehaviour
             Debug.Log("PERFORMED ALL SWEEPS");
 
             state = SweepState.won;
-            //parentAnim.SetInteger("GameState", 1);
+            //parentAnim.SetInteger("TurnipState", 1);
 
             if (minigameManager != null)
                 minigameManager.WinCondition();
@@ -130,7 +130,7 @@ public class Sweeper : MonoBehaviour
     public void GameOver()
     {
         state = SweepState.lost;
-        anim.SetInteger("GameState", -1);
+        anim.SetInteger("TurnipState", -1);
     }
 
     private void OnEnable()

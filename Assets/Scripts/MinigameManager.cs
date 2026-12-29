@@ -204,6 +204,7 @@ public class MinigameManager : MonoBehaviour
         }
 
         Debug.Log("Win Condition :)");
+        if (middleMan != null) middleMan.GameConcluded(true);
 
         if (DEVELOPING_MINIGAME)
             return;
@@ -229,6 +230,7 @@ public class MinigameManager : MonoBehaviour
         }
 
         Debug.Log("Lose Condition :(");
+        if (middleMan != null) middleMan.GameConcluded(false);
 
         if (DEVELOPING_MINIGAME)
             return;

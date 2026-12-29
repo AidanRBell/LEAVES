@@ -24,7 +24,7 @@ public class Turnips : MonoBehaviour
     PlayerControls controls;
     bool left, right, up, down, action;
 
-    enum GameState
+    enum TurnipState
     {
         idle,
         clockwise,
@@ -32,11 +32,11 @@ public class Turnips : MonoBehaviour
         backward,
         won,
         lost
-    } [SerializeField] GameState state;
+    } [SerializeField] TurnipState state;
 
     private void Start()
     {
-        state = GameState.idle;
+        state = TurnipState.idle;
 
         couchBody = couch.GetComponent<Rigidbody2D>();
 
@@ -45,7 +45,7 @@ public class Turnips : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (state == GameState.won || state == GameState.lost)
+        if (state == TurnipState.won || state == TurnipState.lost)
         {
 
         }
@@ -67,7 +67,7 @@ public class Turnips : MonoBehaviour
     {
         if (checkedIfInTarget) checkedIfInTarget = false;
 
-        if (state == GameState.clockwise) // t1 rotates around t2
+        if (state == TurnipState.clockwise) // t1 rotates around t2
         {
             float angleBefore = angleBetweenPoints(t2.position, couch.position);
 
@@ -91,7 +91,7 @@ public class Turnips : MonoBehaviour
     {
         if (checkedIfInTarget) checkedIfInTarget = false;
 
-        state = GameState.clockwise;
+        state = TurnipState.clockwise;
 
         float rotationAmount = rotateSpeed * Time.fixedDeltaTime;
         
@@ -108,7 +108,7 @@ public class Turnips : MonoBehaviour
     {
         if (checkedIfInTarget) checkedIfInTarget = false;
 
-        state = GameState.counterclockwise;
+        state = TurnipState.counterclockwise;
 
         float rotationAmount = -rotateSpeed * Time.fixedDeltaTime;
 
@@ -124,7 +124,7 @@ public class Turnips : MonoBehaviour
 
     void Forward()
     {
-        state = GameState.backward;
+        state = TurnipState.backward;
 
         if (checkedIfInTarget) checkedIfInTarget = false;
 
@@ -136,7 +136,7 @@ public class Turnips : MonoBehaviour
 
     void Backward()
     {
-        state = GameState.backward;
+        state = TurnipState.backward;
 
         if (checkedIfInTarget) checkedIfInTarget = false;
 
@@ -149,7 +149,7 @@ public class Turnips : MonoBehaviour
 
     void Idle()
     {
-        state = GameState.idle;
+        state = TurnipState.idle;
         couchBody.linearVelocity = Vector2.zero;
 
         if (!checkedIfInTarget)
@@ -158,7 +158,7 @@ public class Turnips : MonoBehaviour
             {
                 Debug.Log("couch is in target");
                 // minigameManager.WinCondition();
-                state = GameState.won;
+                state = TurnipState.won;
                 checkedIfInTarget = true;
             }
         }
@@ -242,7 +242,7 @@ public class Turnips : MonoBehaviour
     {
         if (checkedIfInTarget) checkedIfInTarget = false;
 
-        state = GameState.clockwise;
+        state = TurnipState.clockwise;
 
         float rotationAmount = rotateSpeed * Time.fixedDeltaTime;
 
